@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000";
+const API = "https://reachly-backend-8qix.onrender.com";
 
 const readLocal = (key, fallback) => {
   try {
